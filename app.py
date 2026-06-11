@@ -8,7 +8,7 @@ api_key = st.secrets["GEMINI_API_KEY"]
 
 with st.sidebar:
     st.header("설정")
-    model_name = st.selectbox("모델", ["gemini-1.5-flash", "gemini-1.5-pro", "gemini-2.0-flash"])
+    model_name = st.selectbox("모델", ["gemini-2.5-flash", "gemini-1.5-flash", "gemini-1.5-pro", "gemini-2.0-flash"])
 
 st.divider()
 
